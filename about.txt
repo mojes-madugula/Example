@@ -1,0 +1,21 @@
+Project scope
+- Build a small multi-page Valentine's website with three HTML files: index.html, surprise.html, and photos.html.
+
+Required pages and behaviors
+1) index.html
+   - Heading: "Happy Valentine's Day!" with a warm caption underneath.
+   - Colorful background (gradient/pastels).
+   - Prominent button labeled "Click here for surprise" linking to surprise.html.
+   - Include hero, optional countdown, featured gifts/cards grid, RSVP/contact form, gallery/testimonials, and footer with social/share links.
+2) surprise.html
+   - Scrolling paragraph text (easy to replace), with an automatic continuous scrolling effect.
+   - Button labeled "Click here for more fun" linking to photos.html.
+3) photos.html
+   - Heading "Photos" plus label "I'll give photos later".
+   - Placeholder grid for images with comments showing where to drop photos.
+
+Implementation notes
+- Use minimal HTML/CSS/JS with semantic tags.
+- Keep links relative for local use.
+- Add comments for where to replace text or insert photos.
+- Provide CSS variables for colors/fonts and subtle animations.

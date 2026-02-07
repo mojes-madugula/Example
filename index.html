@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Valentine's Day Celebration</title>
+    <meta
+      name="description"
+      content="Celebrate Valentine's Day with a joyful message, countdown, gifts, and a sweet surprise."
+    />
+    <meta property="og:title" content="Happy Valentine's Day!" />
+    <meta
+      property="og:description"
+      content="Warm wishes, a countdown, and more Valentine fun."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/og-valentine.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Happy Valentine's Day!" />
+    <meta
+      name="twitter:description"
+      content="Warm wishes, a countdown, and more Valentine fun."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="container hero__content">
+        <p class="eyebrow">Valentine's Day • Love & Joy</p>
+        <h1>Happy Valentine's Day!</h1>
+        <p class="subheadline">
+          Wishing you a day filled with warmth, laughter, and a little extra sparkle.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="surprise.html">Click here for surprise</a>
+          <a class="button button--ghost" href="#rsvp">Send a sweet note</a>
+        </div>
+        <div class="hero__stats" aria-label="Countdown to Valentine's Day">
+          <div>
+            <span id="countdown">Loading countdown…</span>
+            <small>Countdown to the big day</small>
+          </div>
+        </div>
+      </div>
+      <div class="floating-hearts" aria-hidden="true">
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+        <span>❤</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="gifts">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="gifts">Featured gifts & ideas</h2>
+            <p>Pick a thoughtful gesture or card to share the love.</p>
+          </div>
+          <div class="grid cards">
+            <article class="card">
+              <div class="card__image" role="img" aria-label="Bouquet of roses"></div>
+              <h3>Classic Roses</h3>
+              <p>Fresh blooms to say “I love you.”</p>
+              <a href="#" class="text-link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="card__image" role="img" aria-label="Handwritten love letter"></div>
+              <h3>Handwritten Notes</h3>
+              <p>Share a heartfelt letter in your own words.</p>
+              <a href="#" class="text-link">Buy</a>
+            </article>
+            <article class="card">
+              <div class="card__image" role="img" aria-label="Chocolate gift box"></div>
+              <h3>Sweet Treats</h3>
+              <p>Chocolate and desserts for a cozy night in.</p>
+              <a href="#" class="text-link">Learn more</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" aria-labelledby="gallery">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="gallery">Gallery & testimonials</h2>
+            <p>Little memories and notes of love (placeholder content).</p>
+          </div>
+          <div class="grid gallery">
+            <figure class="gallery__item">
+              <div class="gallery__placeholder">Photo 1</div>
+              <figcaption>“The sweetest surprise ever.”</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <div class="gallery__placeholder">Photo 2</div>
+              <figcaption>“A perfect Valentine’s date.”</figcaption>
+            </figure>
+            <figure class="gallery__item">
+              <div class="gallery__placeholder">Photo 3</div>
+              <figcaption>“Pure joy and happy hearts.”</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="rsvp" aria-labelledby="rsvp-title">
+        <div class="container">
+          <div class="section__header">
+            <h2 id="rsvp-title">RSVP or share a message</h2>
+            <p>Send a quick note or RSVP for a Valentine’s get-together.</p>
+          </div>
+          <form class="form" data-form>
+            <div class="form__row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form__row">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="form__row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write a sweet message..."
+                required
+              ></textarea>
+            </div>
+            <button class="button" type="submit">Send love</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+            <!-- Optional: add form action or Netlify Forms attributes here. -->
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <div>
+          <strong>Share the love</strong>
+          <p>Follow along for more Valentine inspiration.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#top">Back to top</a>
+          <a href="photos.html">Photos</a>
+          <a href="surprise.html">Surprise</a>
+        </div>
+        <div class="footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">Donate</a>
+        </div>
+      </div>
+      <p class="footer__copy">© 2025 Valentine Celebration. Made with love.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
